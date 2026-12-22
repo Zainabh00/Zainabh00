@@ -1,6 +1,7 @@
 # Hi, I'm Zainab 👋
 
 **Computer Science Graduate | IT Support & Data Analysis**
+  
 📍 Eastern Province, Saudi Arabia
 
 I solve technical issues and turn data into clear dashboards. I'm currently a Digital Health IT trainee, working with support tickets, device configuration, network setup, and troubleshooting.
@@ -20,9 +21,9 @@ I solve technical issues and turn data into clear dashboards. I'm currently a Di
 
 ## 🛠️ Skills
 
-**Data:** SQL · Python (Pandas) · Excel · Power BI (DAX) · Tableau
-**IT Support:** Troubleshooting · Ticket Management · Network Configuration · Device Setup
-**Web:** HTML · CSS · Vue.js · Git
+- **Data:** SQL · Python (Pandas) · Excel · Power BI (DAX) · Tableau
+- **IT Support:** Troubleshooting · Ticket Management · Network Configuration · Device Setup
+- **Web:** HTML · CSS · Vue.js · Git
 
 ---
 
